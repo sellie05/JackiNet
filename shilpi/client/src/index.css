@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --glass-tint: 255, 255, 255;
+  --glass-tint-strong: 255, 255, 255;
+  --ink: 12, 14, 20;
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'SF Pro Display', 'Inter', system-ui, -apple-system, sans-serif;
+  background: #05060a;
+  color: rgba(255, 255, 255, 0.92);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ---------- Ambient background: the colored light the glass refracts ---------- */
+
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #05060a;
+}
+
+.ambient-blob {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(90px);
+  opacity: 0.55;
+  will-change: transform;
+  animation: drift 26s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(4%, -3%, 0) scale(1.08); }
+  100% { transform: translate3d(-3%, 4%, 0) scale(0.98); }
+}
+
+/* ---------- Liquid Glass core ---------- */
+
+.glass {
+  position: relative;
+  background: linear-gradient(
+    160deg,
+    rgba(var(--glass-tint-strong), 0.14),
+    rgba(var(--glass-tint), 0.05) 60%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -12px 24px -18px rgba(255, 255, 255, 0.12),
+    0 8px 30px -12px rgba(0, 0, 0, 0.55),
+    0 1px 1px rgba(0, 0, 0, 0.2);
+  border-radius: 28px;
+  transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.25, 1),
+    box-shadow 0.45s ease, border-color 0.45s ease, background 0.45s ease;
+}
+
+.glass::before {
+  /* specular sweep: a soft bright streak like light catching curved glass */
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(255, 255, 255, 0.06) 18%,
+    rgba(255, 255, 255, 0) 32%
+  );
+  pointer-events: none;
+  mix-blend-mode: overlay;
+}
+
+.glass-interactive {
+  cursor: pointer;
+}
+
+.glass-interactive:hover {
+  transform: translateY(-2px) scale(1.012);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -12px 24px -18px rgba(255, 255, 255, 0.18),
+    0 16px 40px -14px rgba(0, 0, 0, 0.6);
+}
+
+.glass-interactive:active {
+  transform: translateY(0px) scale(0.985);
+  transition-duration: 0.15s;
+}
+
+.glass-pill {
+  border-radius: 999px;
+}
+
+.glass-nav {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.03)
+  );
+  backdrop-filter: blur(30px) saturate(200%);
+  -webkit-backdrop-filter: blur(30px) saturate(200%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-tinted-violet {
+  --glass-tint-strong: 167, 139, 250;
+}
+.glass-tinted-amber {
+  --glass-tint-strong: 251, 191, 36;
+}
+.glass-tinted-emerald {
+  --glass-tint-strong: 52, 211, 153;
+}
+
+.liquid-btn {
+  border-radius: 999px;
+  background: linear-gradient(160deg, rgba(255,255,255,0.9), rgba(255,255,255,0.65));
+  color: #0a0a12;
+  font-weight: 600;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.9),
+    0 6px 18px -6px rgba(255,255,255,0.25),
+    0 2px 8px rgba(0,0,0,0.35);
+  transition: transform 0.35s cubic-bezier(0.2,0.9,0.25,1), box-shadow 0.35s ease, filter 0.35s ease;
+}
+.liquid-btn:hover {
+  transform: translateY(-1px) scale(1.03);
+  filter: brightness(1.03);
+}
+.liquid-btn:active {
+  transform: scale(0.96);
+  transition-duration: 0.12s;
+}
+
+.liquid-btn-ghost {
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(16px);
+  color: rgba(255, 255, 255, 0.92);
+  transition: transform 0.35s cubic-bezier(0.2,0.9,0.25,1), background 0.35s ease;
+}
+.liquid-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-1px) scale(1.02);
+}
+.liquid-btn-ghost:active {
+  transform: scale(0.96);
+}
+
+.text-glow {
+  text-shadow: 0 0 40px rgba(167, 139, 250, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

@@ -1,0 +1,23 @@
+{
+  "month": "July 2026",
+  "totalRevenue": 214870.00,
+  "split": {
+    "creatorPool": { "percent": 70, "amount": 150409.00, "label": "Creator pool", "note": "Distributed by watch-time share among curated-tier creators." },
+    "workerWages": { "percent": 12, "amount": 25784.40, "label": "Worker-member wages", "note": "Salaries for the ~30-person operating coop: engineering, moderation, support." },
+    "platformOps": { "percent": 10, "amount": 21487.00, "label": "Infrastructure & hosting", "note": "Transcoding, storage, bandwidth, PeerTube federation nodes." },
+    "viewerDividend": { "percent": 5, "amount": 10743.50, "label": "Viewer-member dividend pool", "note": "Paid out or credited toward subscription cost, pro-rated by membership tenure." },
+    "reserve": { "percent": 3, "amount": 6446.10, "label": "Cooperative reserve fund", "note": "Governance-controlled reserve, released only by member vote." }
+  },
+  "membershipClasses": [
+    { "class": "Worker-members", "count": 31, "votingWeight": "1 member, 1 vote", "description": "Staff who operate Shilpi day-to-day. Elect the operating board." },
+    { "class": "Creator-members", "count": 118, "votingWeight": "1 member, 1 vote", "description": "Verified curated-tier creators. Elect the creator council and approve payout formula changes." },
+    { "class": "Viewer-members", "count": 42600, "votingWeight": "1 member, 1 vote after 90 days", "description": "Paying subscribers. Vote on the annual dividend-vs-reinvestment split." }
+  ],
+  "history": [
+    { "month": "Mar 2026", "totalRevenue": 178200 },
+    { "month": "Apr 2026", "totalRevenue": 186450 },
+    { "month": "May 2026", "totalRevenue": 195310 },
+    { "month": "Jun 2026", "totalRevenue": 203980 },
+    { "month": "Jul 2026", "totalRevenue": 214870 }
+  ]
+}

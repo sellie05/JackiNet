@@ -1,0 +1,8 @@
+[
+  { "id": "g1", "title": "Repairing a 1970s Reel-to-Reel Deck", "channel": "tape.repair", "instance": "diode.zone", "duration": "18:42", "views": 4210, "thumbGradient": ["#64748b", "#1e293b"] },
+  { "id": "g2", "title": "Community Garden Update: Week 14", "channel": "greenblock", "instance": "peertube.social", "duration": "07:15", "views": 892, "thumbGradient": ["#65a30d", "#1a2e05"] },
+  { "id": "g3", "title": "Full Set: Live at Café Nocturne", "channel": "nocturne-sessions", "instance": "video.blender.org", "duration": "54:03", "views": 12980, "thumbGradient": ["#db2777", "#500724"] },
+  { "id": "g4", "title": "Building a RISC-V Core From Scratch, Part 9", "channel": "hobby-silicon", "instance": "tilvids.com", "duration": "36:27", "views": 6304, "thumbGradient": ["#0891b2", "#083344"] },
+  { "id": "g5", "title": "Street Photography in the Rain", "channel": "wetlens", "instance": "peertube.tv", "duration": "11:58", "views": 3021, "thumbGradient": ["#7c3aed", "#2e1065"] },
+  { "id": "g6", "title": "Municipal Budget Explainer: Where Your Taxes Go", "channel": "civic-notes", "instance": "diode.zone", "duration": "14:09", "views": 1774, "thumbGradient": ["#ea580c", "#431407"] }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "v1",
+    "creatorId": "c1",
+    "title": "Why Bridges Hum in the Wind",
+    "description": "A field trip to three suspension bridges to explain resonance, damping, and the Tacoma Narrows myth everyone gets wrong.",
+    "duration": "24:18",
+    "thumbGradient": ["#8b5cf6", "#312e81"],
+    "publishedAt": "2026-08-02",
+    "views": 88210
+  },
+  {
+    "id": "v2",
+    "creatorId": "c3",
+    "title": "The Last Wood-Fired Bakery in Lyon",
+    "description": "One night with a third-generation baker who refuses to switch to gas.",
+    "duration": "31:04",
+    "thumbGradient": ["#10b981", "#064e3b"],
+    "publishedAt": "2026-08-11",
+    "views": 152300
+  },
+  {
+    "id": "v3",
+    "creatorId": "c2",
+    "title": "The Salt Roads of West Africa",
+    "description": "How trans-Saharan salt trade routes shaped empires long before European contact.",
+    "duration": "42:51",
+    "thumbGradient": ["#f59e0b", "#7c2d12"],
+    "publishedAt": "2026-07-28",
+    "views": 61900
+  },
+  {
+    "id": "v4",
+    "creatorId": "c4",
+    "title": "Explaining a Hohmann Transfer With String and Two Oranges",
+    "description": "The cheapest possible way to visualize how spacecraft actually get to Mars.",
+    "duration": "16:40",
+    "thumbGradient": ["#6366f1", "#1e1b4b"],
+    "publishedAt": "2026-08-19",
+    "views": 34500
+  },
+  {
+    "id": "v5",
+    "creatorId": "c5",
+    "title": "Six Weeks Waiting for One Owl",
+    "description": "Behind-the-scenes of a single 40-second shot of a barn owl hunting at dusk.",
+    "duration": "19:22",
+    "thumbGradient": ["#14b8a6", "#134e4a"],
+    "publishedAt": "2026-08-21",
+    "views": 47800
+  },
+  {
+    "id": "v6",
+    "creatorId": "c1",
+    "title": "The Physics of a Perfectly Thrown Spiral",
+    "description": "Gyroscopic stability, angular momentum, and why wobbly throws lose distance.",
+    "duration": "21:09",
+    "thumbGradient": ["#8b5cf6", "#1e3a8a"],
+    "publishedAt": "2026-07-15",
+    "views": 102400
+  },
+  {
+    "id": "v7",
+    "creatorId": "c3",
+    "title": "A Whole Meal From One Cast Iron Pan",
+    "description": "No sponsors, no upsell gadgets, just technique.",
+    "duration": "27:33",
+    "thumbGradient": ["#10b981", "#065f46"],
+    "publishedAt": "2026-06-30",
+    "views": 201700
+  },
+  {
+    "id": "v8",
+    "creatorId": "c4",
+    "title": "What Voyager 1 Can Still Hear",
+    "description": "The current state of humanity's most distant machine, 48 years on.",
+    "duration": "22:57",
+    "thumbGradient": ["#ec4899", "#4c0519"],
+    "publishedAt": "2026-08-05",
+    "views": 76200
+  }
+]

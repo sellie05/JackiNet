@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c1",
+    "handle": "@lantern-lab",
+    "name": "Lantern Lab",
+    "category": "Science & Engineering",
+    "bio": "Deep-dive documentaries on the physics hiding in everyday objects.",
+    "avatarGradient": ["#8b5cf6", "#3b82f6"],
+    "subscribers": 41200,
+    "coopMember": true,
+    "memberSince": "2024-02-11",
+    "lifetimeRevenueShare": 68450.32
+  },
+  {
+    "id": "c2",
+    "handle": "@salt-and-slate",
+    "name": "Salt & Slate",
+    "category": "History",
+    "bio": "Long-form history essays, filmed on location, no ad reads.",
+    "avatarGradient": ["#f59e0b", "#ef4444"],
+    "subscribers": 27800,
+    "coopMember": true,
+    "memberSince": "2024-05-03",
+    "lifetimeRevenueShare": 39120.10
+  },
+  {
+    "id": "c3",
+    "handle": "@quiet-kitchen",
+    "name": "The Quiet Kitchen",
+    "category": "Food & Craft",
+    "bio": "Slow cooking, real ingredients, zero sponsorship segments.",
+    "avatarGradient": ["#10b981", "#06b6d4"],
+    "subscribers": 63500,
+    "coopMember": true,
+    "memberSince": "2023-11-22",
+    "lifetimeRevenueShare": 91230.75
+  },
+  {
+    "id": "c4",
+    "handle": "@orbit-notes",
+    "name": "Orbit Notes",
+    "category": "Space",
+    "bio": "Mission explainers and orbital mechanics for curious people.",
+    "avatarGradient": ["#6366f1", "#ec4899"],
+    "subscribers": 18900,
+    "coopMember": true,
+    "memberSince": "2025-01-09",
+    "lifetimeRevenueShare": 15870.40
+  },
+  {
+    "id": "c5",
+    "handle": "@fieldnotes",
+    "name": "Fieldnotes",
+    "category": "Nature",
+    "bio": "Independent wildlife camerawork from a two-person crew.",
+    "avatarGradient": ["#14b8a6", "#84cc16"],
+    "subscribers": 34700,
+    "coopMember": true,
+    "memberSince": "2024-08-17",
+    "lifetimeRevenueShare": 45330.60
+  }
+]
